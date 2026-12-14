@@ -1,0 +1,27 @@
+{"ts": "2026-12-14T21:44:16Z", "event": "tls.handshake", "peer": "('127.0.0.1', 48614)", "tls_version": "TLSv1.3", "cipher": "TLS_AES_256_GCM_SHA384"}
+{"ts": "2026-12-14T21:44:16Z", "event": "auth.ok", "peer": "('127.0.0.1', 48614)", "user": "alice"}
+{"ts": "2026-12-14T21:44:16Z", "event": "data.ok", "peer": "('127.0.0.1', 48614)", "user": "alice", "bytes": 9}
+{"ts": "2026-12-14T21:44:16Z", "event": "conn.closed", "peer": "('127.0.0.1', 48614)"}
+{"ts": "2026-12-14T21:44:16Z", "event": "tls.handshake", "peer": "('127.0.0.1', 25184)", "tls_version": "TLSv1.3", "cipher": "TLS_AES_256_GCM_SHA384"}
+{"ts": "2026-12-14T21:44:16Z", "event": "auth.ok", "peer": "('127.0.0.1', 25184)", "user": "alice"}
+{"ts": "2026-12-14T21:44:16Z", "event": "data.bad_hmac", "peer": "('127.0.0.1', 25184)", "user": "alice"}
+{"ts": "2026-12-14T21:44:16Z", "event": "conn.closed", "peer": "('127.0.0.1', 25184)"}
+{"ts": "2026-12-14T21:44:16Z", "event": "tls.handshake", "peer": "('127.0.0.1', 45147)", "tls_version": "TLSv1.3", "cipher": "TLS_AES_256_GCM_SHA384"}
+{"ts": "2026-12-14T21:44:17Z", "event": "auth.ok", "peer": "('127.0.0.1', 45147)", "user": "alice"}
+{"ts": "2026-12-14T21:44:17Z", "event": "data.invalid_token", "peer": "('127.0.0.1', 45147)"}
+{"ts": "2026-12-14T21:44:17Z", "event": "conn.closed", "peer": "('127.0.0.1', 45147)"}
+{"ts": "2026-12-14T21:44:17Z", "event": "tls.handshake", "peer": "('127.0.0.1', 39395)", "tls_version": "TLSv1.3", "cipher": "TLS_AES_256_GCM_SHA384"}
+{"ts": "2026-12-14T21:44:17Z", "event": "auth.fail", "peer": "('127.0.0.1', 39395)", "user": "bob", "reason": "invalid_credentials"}
+{"ts": "2026-12-14T21:44:17Z", "event": "conn.closed", "peer": "('127.0.0.1', 39395)"}
+{"ts": "2026-12-14T21:44:17Z", "event": "tls.handshake", "peer": "('127.0.0.1', 60001)", "tls_version": "TLSv1.3", "cipher": "TLS_AES_256_GCM_SHA384"}
+{"ts": "2026-12-14T21:44:18Z", "event": "auth.fail", "peer": "('127.0.0.1', 60001)", "user": "bob", "reason": "invalid_credentials"}
+{"ts": "2026-12-14T21:44:18Z", "event": "conn.closed", "peer": "('127.0.0.1', 60001)"}
+{"ts": "2026-12-14T21:44:18Z", "event": "tls.handshake", "peer": "('127.0.0.1', 55444)", "tls_version": "TLSv1.3", "cipher": "TLS_AES_256_GCM_SHA384"}
+{"ts": "2026-12-14T21:44:18Z", "event": "auth.fail", "peer": "('127.0.0.1', 55444)", "user": "bob", "reason": "invalid_credentials"}
+{"ts": "2026-12-14T21:44:18Z", "event": "conn.closed", "peer": "('127.0.0.1', 55444)"}
+{"ts": "2026-12-14T21:44:18Z", "event": "tls.handshake", "peer": "('127.0.0.1', 59149)", "tls_version": "TLSv1.3", "cipher": "TLS_AES_256_GCM_SHA384"}
+{"ts": "2026-12-14T21:44:18Z", "event": "auth.fail", "peer": "('127.0.0.1', 59149)", "user": "bob", "reason": "invalid_credentials"}
+{"ts": "2026-12-14T21:44:18Z", "event": "conn.closed", "peer": "('127.0.0.1', 59149)"}
+{"ts": "2026-12-14T21:44:18Z", "event": "tls.handshake", "peer": "('127.0.0.1', 61124)", "tls_version": "TLSv1.3", "cipher": "TLS_AES_256_GCM_SHA384"}
+{"ts": "2026-12-14T21:44:19Z", "event": "auth.locked", "peer": "('127.0.0.1', 61124)", "user": "bob", "reason": "max_fails_reached"}
+{"ts": "2026-12-14T21:44:19Z", "event": "conn.closed", "peer": "('127.0.0.1', 61124)"}
